@@ -1,0 +1,21 @@
+
+# Ejecutables y archivos binarios
+*.exe
+*.scr
+*.bin
+*.dll
+
+# Registros
+*.log
+
+# Capturas privadas
+*.jpeg
+*.jpg
+*.png
+
+# Archivos temporales
+*.tmp
+*.bak
+
+# Configuración privada
+.env
